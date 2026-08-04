@@ -31,13 +31,6 @@ I design and build scalable, modern web applications.
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 <!-- ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) -->
 
-### What I Do:
-- Static & Dynamic Websites
-- Full-Stack Web Applications
-- REST API Development
-- Bug Fixing & Performance Optimization
-- Backend Integration
-
   
 <!--
 ### Contact:
